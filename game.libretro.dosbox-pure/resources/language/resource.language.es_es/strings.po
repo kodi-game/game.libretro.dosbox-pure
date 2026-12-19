@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.dosbox-pure\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 21:35i\n"
-"PO-Revision-Date: 2026-12-16 21:23+0000\n"
+"PO-Revision-Date: 2026-12-19 09:54+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-dosbox-pure/es_es/>\n"
 "Language: es_es\n"
@@ -1074,7 +1074,7 @@ msgstr "Ajustes de la tarjeta gráfica emulada y de la relación de aspecto."
 
 msgctxt "#30253"
 msgid "Emulated Graphics Chip (restart required)"
-msgstr "Chip Gráfico Emulado (es necesario reiniciar)"
+msgstr "Chip Gráfico Emulado (requiere reiniciar)"
 
 msgctxt "#30254"
 msgid "The type of graphics chip that DOSBox will emulate."
@@ -1162,7 +1162,7 @@ msgstr "Negro y verde"
 
 msgctxt "#30275"
 msgid "SVGA Mode (restart required)"
-msgstr "Modo SVGA (es necesario reiniciar)"
+msgstr "Modo SVGA (requiere reiniciar)"
 
 msgctxt "#30276"
 msgid "The SVGA variation that is being emulated. Try changing this if you encounter graphical glitches."
@@ -1194,7 +1194,7 @@ msgstr "Paradise PVGA1A"
 
 msgctxt "#30283"
 msgid "SVGA Memory (restart required)"
-msgstr "Memoria SVGA (es necesario reiniciar)"
+msgstr "Memoria SVGA (requiere reiniciar)"
 
 msgctxt "#30284"
 msgid "The amount of memory available to the emulated SVGA card."
@@ -1482,7 +1482,7 @@ msgstr "Otros ajustes de emulación de hardware para RAM, CPU y SO."
 
 msgctxt "#30351"
 msgid "Memory Size (restart required)"
-msgstr "Tamaño de Memoria (es necesario reiniciar)"
+msgstr "Tamaño de Memoria (requiere reiniciar)"
 
 msgctxt "#30352"
 msgid ""
@@ -1566,7 +1566,7 @@ msgstr "Módem de Marcación (Estándar Hayes)"
 
 msgctxt "#30371"
 msgid "CPU Type (restart required)"
-msgstr "Tipo de CPU (es necesario reiniciar)"
+msgstr "Tipo de CPU (requiere reiniciar)"
 
 msgctxt "#30372"
 msgid ""
@@ -1634,7 +1634,7 @@ msgstr "Simple (intérprete optimizado para juegos antiguos en modo real)"
 
 msgctxt "#30385"
 msgid "Advanced > OS Disk Modifications (restart required)"
-msgstr "Avanzado > Modificaciones del Disco del SO (es necesario reiniciar)"
+msgstr "Avanzado > Modificaciones del Disco del SO (requiere reiniciar)"
 
 msgctxt "#30386"
 msgid ""
@@ -1660,7 +1660,7 @@ msgstr "Guardar Diferencias por Contenido"
 
 msgctxt "#30390"
 msgid "Advanced > Free Space on D: in OS (restart required)"
-msgstr "Avanzado > Espacio Libre en D: en el SO (es necesario reiniciar)"
+msgstr "Avanzado > Espacio Libre en D: en el SO (requiere reiniciar)"
 
 msgctxt "#30391"
 msgid ""
@@ -1720,7 +1720,7 @@ msgstr "Ajustes de MIDI, SoundBlaster y otros ajustes de audio."
 
 msgctxt "#30402"
 msgid "Audio Sample Rate (restart required)"
-msgstr "Frecuencia de Muestreo de Audio (es necesario reiniciar)"
+msgstr "Frecuencia de Muestreo de Audio (requiere reiniciar)"
 
 msgctxt "#30403"
 msgid "This should match the frontend audio output rate (Hz) setting."
@@ -1968,7 +1968,7 @@ msgstr "Nuked OPL3 de alta calidad"
 
 msgctxt "#30461"
 msgid "Advanced > Enable Gravis Ultrasound (restart required)"
-msgstr "Avanzado > Activar Gravis Ultrasound (es necesario reiniciar)"
+msgstr "Avanzado > Activar Gravis Ultrasound (requiere reiniciar)"
 
 msgctxt "#30462"
 msgid ""
@@ -1980,7 +1980,7 @@ msgstr ""
 
 msgctxt "#30463"
 msgid "Advanced > Enable Tandy Sound Device (restart required)"
-msgstr "Avanzado > Activar Tandy Sound Device (es necesario reiniciar)"
+msgstr "Avanzado > Activar Tandy Sound Device (requiere reiniciar)"
 
 msgctxt "#30464"
 msgid "Enable Tandy Sound Device emulation even when running without Tandy Graphics Adapter emulation."
