@@ -23,6 +23,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">DOS (DOSBox-Pure)</summary>
 		<summary lang="cs_CZ">DOS (DOSBox-Pure)</summary>
 		<summary lang="da_DK">DOS (DOSBox-Pure)</summary>
 		<summary lang="en_GB">DOS (DOSBox-Pure)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">DOS (DOSBox-Pure)</summary>
 		<summary lang="sv_SE">DOS (DOSBox-Pure)</summary>
 		<summary lang="zh_CN">DOS (DOSBox-Pure)</summary>
+		<description lang="ca_ES">DOSBox Pure és una bifurcació nova de DOSBox creada per a RetroArch/Libretro, pensada per ser senzilla i fàcil d&apos;utilitzar.</description>
 		<description lang="cs_CZ">DOSBox Pure je nová odvozená verze DOSBoxu vytvořená pro RetroArch/Libretro se zaměřením na jednoduchost a snadné použití.</description>
 		<description lang="da_DK">DOSBox Pure er en ny fork af DOSBox bygget til RetroArch/Libretro med henblik på enkelhed og brugervenlighed.</description>
 		<description lang="de_DE">DOSBox Pure ist ein neuer Ableger von DOSBox für RetroArch/Libretro, der auf Einfachheit und Benutzerfreundlichkeit abzielt.</description>
