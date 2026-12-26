@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.dosbox-pure\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-26 21:35i\n"
-"PO-Revision-Date: 2026-12-26 09:23+0000\n"
+"PO-Revision-Date: 2026-12-26 12:13+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-dosbox-pure/sv_se/>\n"
 "Language: sv_se\n"
@@ -720,7 +720,7 @@ msgstr "Ställ in dödzonen för styrspakens analoga spakar. Kan användas för 
 
 msgctxt "#30168"
 msgid "0%"
-msgstr "0 %"
+msgstr "0%"
 
 msgctxt "#30169"
 msgid "5%"
@@ -938,19 +938,19 @@ msgstr "64 %"
 
 msgctxt "#30219"
 msgid "66%"
-msgstr "66 %"
+msgstr "66%"
 
 msgctxt "#30220"
 msgid "67%"
-msgstr "67 %"
+msgstr "67%"
 
 msgctxt "#30221"
 msgid "68%"
-msgstr "68 %"
+msgstr "68%"
 
 msgctxt "#30222"
 msgid "69%"
-msgstr "69 %"
+msgstr "69%"
 
 msgctxt "#30223"
 msgid "71%"
@@ -1808,7 +1808,7 @@ msgstr "225 %"
 
 msgctxt "#30422"
 msgid "250%"
-msgstr "250 %"
+msgstr "250%"
 
 msgctxt "#30423"
 msgid "275%"
